@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js build output
+.next/
+out/
+build/
+
+# Environment variables (NEVER commit API keys)
+.env
+.env.local
+.env.*.local
+
+# User local data & runtime storage (100% private)
+data/
+/data/*.json
+/data/*.tmp
+
+# Compiled launchers, release kits & logs
+releases/
+*.exe
+*.log
+.build-launch.ps1
+launcher/Our0b0r0sLauncher.cs
+
+# OS & TypeScript cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+next-env.d.ts
